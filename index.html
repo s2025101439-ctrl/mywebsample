@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hi Madame :))</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<div id="pinScreen" class="pin-screen">
+    <div class="pin-box">
+        <h2>Secret Mailbox ♡</h2>
+        <p>Enter the 4-digit PIN to continue.</p>
+
+        <input
+            type="password"
+            id="pinInput"
+            maxlength="4"
+            inputmode="numeric"
+            placeholder="••••"
+        >
+
+        <button id="pinButton" type="button">
+            Unlock ♡
+        </button>
+
+        <p id="pinError"></p>
+    </div>
+</div>
+
+
+    <div class="container">
+    
+        <!-- SCRAPBOOK DECORATIONS -->
+    <div class="sticker sticker-star">✦</div>
+    <div class="sticker sticker-heart">♡</div>
+    <div class="sticker sticker-bow">🎀</div><div class="sticker sticker-cat">🐱</div>
+    <div class="sticker sticker-flower">🌻</div>
+    <div class="sticker sticker-star2">⭐</div>
+
+
+        <h1>Dear Julia,</h1>
+
+        <h2>Happy birthday! ^_^</h2>
+
+        <p>
+            I made something for you
+        </p>
+
+        <button id="surpriseButton">
+            Open on your birthday 😾
+        </button>
+
+        <p class="date">
+            12/28/2026
+        </p>
+    </div>
+
+     <section class="memories" id="memories">
+
+        <h2>Our Little Memories ♡</h2>
+
+        <p class="memories-intro">
+            A collection of moments worth remembering.
+        </p>
+
+        <div class="gallery">
+
+            <!-- PHOTO 1 -->
+            <div class="polaroid">
+                <img
+                    src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600"
+                    alt="Beautiful sunrise landscape"
+                >
+
+                <p>Beautiful beginnings ♡</p>
+            </div>
+
+            <!-- PHOTO 2 -->
+            <div class="polaroid">
+                <img
+                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+                    alt="Peaceful mountain landscape"
+                >
+
+                <p>Little things matter.</p>
+            </div>
+
+            <!-- PHOTO 3 -->
+            <div class="polaroid">
+                <img
+                    src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+                    alt="Beautiful forest scenery"
+                >
+
+                <p>Moments to treasure ♡</p>
+            </div>
+
+        </div>
+
+     </section>
+
+
+<!-- =================================
+     JULIA'S PERSONAL MAILBOX
+================================= -->
+
+<section class="mailbox" id="mailbox">
+
+    <h2>Letters for You ♡</h2>
+
+    <p class="mailbox-intro">
+        Little things I want you to know.
+    </p>
+
+    <!-- ENVELOPE BUTTON -->
+
+<button
+    id="envelopeButton"
+    class="envelope"
+    type="button"
+    aria-label="Open mailbox"
+    aria-expanded="false"
+>
+
+    <!-- Letter inside the envelope -->
+    <span class="envelope-letter">
+        <span>For Julia ♡</span>
+    </span>
+
+    <!-- Envelope body -->
+    <span class="envelope-body"></span>
+
+    <!-- Envelope front pocket -->
+    <span class="envelope-pocket"></span>
+
+    <!-- Opening flap -->
+    <span class="envelope-flap"></span>
+
+    <!-- Heart seal -->
+    <span class="envelope-heart">♡</span>
+
+</button>
+
+    <!-- MAILBOX CONTENT -->
+
+    <div id="mailboxContent" class="mailbox-content" hidden>
+
+        <h3>Your Little Letters</h3>
+
+        <div id="letterList" class="letter-list">
+            <!-- Saved letters will appear here -->
+        </div>
+
+        <button id="exportLetters">
+            Download Letter Backup ♡
+        </button>
+
+        <h3 id="formHeading">Write a New Letter ♡</h3>
+
+        <form id="letterForm">
+
+            <label for="letterTitle">Letter Title</label>
+
+            <input
+                type="text"
+                id="letterTitle"
+                placeholder="A little message..."
+                required
+            >
+
+            <label for="letterMessage">Your Message</label>
+
+            <textarea
+                id="letterMessage"
+                rows="6"
+                placeholder="Dear Julia..."
+                required
+            ></textarea>
+
+            <div class="letter-buttons">
+
+                <button type="submit" id="saveLetter">
+                    Save Letter ♡
+                </button>
+
+                <button type="button" id="cancelEdit">
+                    Cancel
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>

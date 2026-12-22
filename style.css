@@ -1,0 +1,800 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #dceeff;
+    font-family: 'Nunito', sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.container {
+    margin-top: 40px;
+
+    /* Keep the rest of your existing properties */
+}
+
+.container {
+    background-color: #fffdf8;
+
+    width: 100%;
+    max-width: 550px;
+
+    padding: 60px 30px;
+
+    text-align: center;
+
+    border-radius: 12px;
+
+    border: 2px solid #b9d9f5;
+
+    box-shadow: 8px 8px 0px #a9cdeb;
+
+    position: relative;
+}
+
+h1 {
+    color: #527ba5;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #729bc2;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* PARAGRAPH */
+
+p {
+    color: #6c8199;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* SURPRISE BUTTON */
+
+button {
+    background-color: #8ebce5;
+    color: white;
+
+    border: none;
+    border-radius: 25px;
+
+    padding: 14px 28px;
+
+    font-size: 16px;
+    font-family: Georgia, serif;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+/* BUTTON HOVER EFFECT */
+
+button:hover {
+    background-color: #669ed2;
+    transform: translateY(-3px);
+}
+
+/* BIRTHDAY DATE */
+
+.date {
+    margin-top: 30px;
+    margin-bottom: 0;
+
+    font-size: 14px;
+    color: #9aafc5;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 45px 20px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+}
+
+
+/* =================================
+   OUR LITTLE MEMORIES
+================================= */
+
+.memories {
+    width: 100%;
+    max-width: 1000px;
+
+    margin: 80px auto;
+    padding: 40px 20px;
+
+    text-align: center;
+}
+
+.memories h2 {
+    font-size: 32px;
+    color: #527ba5;
+}
+
+.memories-intro {
+    color: #6c8199;
+    margin-bottom: 40px;
+}
+
+/* GALLERY LAYOUT */
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+/* POLAROID FRAME */
+
+.polaroid {
+    background-color: #fffdf8;
+
+    width: 250px;
+    padding: 12px;
+    padding-bottom: 20px;
+
+    border: 1px solid #d8e5ef;
+
+    box-shadow: 4px 6px 12px rgba(60, 100, 140, 0.18);
+
+    transition: transform 0.3s ease;
+}
+
+/* DIFFERENT PHOTO ANGLES */
+
+.polaroid:nth-child(1) {
+    transform: rotate(-4deg);
+}
+
+.polaroid:nth-child(2) {
+    transform: rotate(3deg);
+}
+
+.polaroid:nth-child(3) {
+    transform: rotate(-2deg);
+}
+
+/* HOVER EFFECT */
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.06);
+    z-index: 2;
+}
+
+/* PHOTO */
+
+.polaroid img {
+    width: 100%;
+    height: 210px;
+
+    object-fit: cover;
+}
+
+/* PHOTO CAPTION */
+
+.polaroid p {
+    font-family: Georgia, serif;
+    font-size: 15px;
+
+    color: #6686a5;
+
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/* MOBILE GALLERY */
+
+@media (max-width: 600px) {
+
+    .memories {
+        margin-top: 50px;
+    }
+
+    .gallery {
+        gap: 30px;
+    }
+
+    .polaroid {
+        width: min(250px, 90%);
+    }
+
+}
+
+
+
+/* =================================
+   JULIA'S PERSONAL MAILBOX
+================================= */
+
+.mailbox {
+    width: 100%;
+    max-width: 750px;
+
+    margin: 50px auto;
+    padding: 35px 25px;
+
+    background-color: #fffdf8;
+
+    border: 2px solid #b9d9f5;
+    border-radius: 15px;
+
+    box-shadow: 6px 6px 0px #a9cdeb;
+
+    text-align: center;
+}
+
+.mailbox h2 {
+    color: #527ba5;
+}
+
+.mailbox-intro {
+    color: #6c8199;
+}
+
+/* ENVELOPE */
+
+.envelope span {
+    font-size: 15px;
+}
+
+/* MAILBOX CONTENT */
+
+.mailbox-content {
+    margin-top: 35px;
+    text-align: left;
+}
+
+.mailbox-content h3 {
+    color: #527ba5;
+    margin: 25px 0 15px;
+}
+
+/* LETTER FORM */
+
+#letterForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#letterForm label {
+    color: #6686a5;
+    font-weight: bold;
+}
+
+#letterForm input,
+#letterForm textarea {
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #b9d9f5;
+    border-radius: 8px;
+
+    background-color: #f5faff;
+
+    color: #527ba5;
+    font-family: Georgia, serif;
+    font-size: 15px;
+
+    outline: none;
+}
+
+#letterForm input:focus,
+#letterForm textarea:focus {
+    border-color: #669ed2;
+}
+
+#letterForm textarea {
+    resize: vertical;
+}
+
+/* LETTER BUTTONS */
+
+.letter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.letter-buttons button {
+    flex: 1;
+}
+
+/* SAVED LETTERS */
+
+
+/* =================================
+   HANDWRITTEN LETTER COLLECTION
+================================= */
+
+.letter-card {
+    position: relative;
+
+    background-color: #fffdf5;
+
+    border: 1px solid #e6dfd0;
+    border-radius: 5px;
+
+    padding: 30px 20px 20px;
+    margin: 25px 5px;
+
+    color: #527ba5;
+
+    box-shadow: 3px 5px 10px rgba(60, 100, 140, 0.15);
+
+    transition: transform 0.3s ease;
+}
+
+/* DECORATIVE WASHI TAPE */
+
+.letter-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: -9px;
+    left: 50%;
+
+    transform: translateX(-50%) rotate(-3deg);
+
+    width: 65px;
+    height: 20px;
+
+    background-color: rgba(142, 188, 229, 0.55);
+
+    border: 1px solid rgba(120, 165, 205, 0.2);
+}
+
+/* ALTERNATING PAPER ANGLES */
+
+.letter-card:nth-child(odd) {
+    transform: rotate(-0.7deg);
+}
+
+.letter-card:nth-child(even) {
+    transform: rotate(0.7deg);
+}
+
+.letter-card:hover {
+    transform: rotate(0deg) translateY(-3px);
+}
+
+/* LETTER TITLE */
+
+.letter-card h4 {
+    font-family: 'Caveat', cursive;
+    font-size: 26px;
+
+    color: #527ba5;
+
+    margin-bottom: 10px;
+}
+
+/* LETTER MESSAGE */
+
+.letter-card p {
+    font-family: 'Caveat', cursive;
+    font-size: 21px;
+    line-height: 1.4;
+
+    color: #6686a5;
+
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+
+    margin-bottom: 15px;
+}
+
+/* LETTER DATE */
+
+.letter-card .letter-date {
+    font-family: 'Nunito', sans-serif;
+    font-size: 12px;
+
+    color: #91a9c1;
+
+    margin-bottom: 8px;
+}
+
+
+.letter-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.letter-actions button {
+    font-size: 13px;
+    padding: 9px 16px;
+}
+
+.empty-message {
+    color: #8ba7c2;
+    font-style: italic;
+    text-align: center;
+}
+
+/* HIDDEN ELEMENTS */
+
+[hidden] {
+    display: none !important;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .mailbox {
+        padding: 25px 15px;
+    }
+
+    .letter-buttons {
+        flex-direction: column;
+    }
+
+}
+
+
+/* HANDWRITTEN FONT */
+
+h1,
+h2,
+h3,
+.polaroid p,
+.letter-card {
+    font-family: 'Caveat', cursive;
+}
+
+/* =================================
+   SCRAPBOOK STICKERS
+================================= */
+
+.container {
+    position: relative;
+}
+
+.sticker {
+    position: absolute;
+    font-size: 30px;
+    pointer-events: none;
+    user-select: none;
+}
+
+.sticker-star {
+    top: 20px;
+    left: 20px;
+    color: #77aadd;
+    transform: rotate(-15deg);
+}
+
+.sticker-heart {
+    top: 65px;
+    right: 25px;
+    color: #e89bb5;
+    font-size: 35px;
+    transform: rotate(15deg);
+}
+
+.sticker-bow {
+    bottom: 20px;
+    right: 25px;
+    font-size: 28px;
+    transform: rotate(12deg);
+}
+
+.sticker-cat {
+    top: -80px;
+    left: 210px;
+    font-size: 100px;
+}
+
+.sticker-flower {
+    bottom: -10px;
+    right: 230px;
+    font-size: 60px;
+}
+
+.sticker-star2 {
+    bottom: 50px;
+    left: 30px;
+    font-size: 25px;
+}   
+
+
+/* =========================================
+   JULIA'S ENVELOPE — REDESIGNED
+========================================= */
+
+.envelope {
+    position: relative;
+
+    width: 280px;
+    height: 200px;
+
+    display: block;
+    margin: 40px auto;
+
+    padding: 0;
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+
+    perspective: 1000px;
+    transform: none;
+
+    overflow: visible;
+}
+
+.envelope:hover {
+    background-color: transparent;
+    transform: none;
+}
+
+/* =========================================
+   1. ENVELOPE BODY
+========================================= */
+
+.envelope-body {
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 160px;
+
+    background: #a9d2f5;
+    border: 2px solid #85b9e5;
+    border-radius: 12px;
+
+    z-index: 1;
+}
+
+/* =========================================
+   2. LETTER
+========================================= */
+
+.envelope-letter {
+    position: absolute;
+
+    left: 12%;
+    bottom: 12px;
+
+    width: 76%;
+    height: 105px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #fffdf5;
+    border: 1px solid #e6dfd0;
+    border-radius: 5px;
+
+    color: #527b9c;
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+
+    z-index: 2;
+
+    transform: translateY(0) rotate(0deg);
+
+    transition: transform 0.8s ease;
+}
+
+/* =========================================
+   3. FRONT FOLDED POCKET
+========================================= */
+
+.envelope-pocket {
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 160px;
+
+    background: #c5e1fa;
+
+    clip-path: polygon(
+        0 0,
+        50% 58%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+
+    border-radius: 0 0 12px 12px;
+
+    z-index: 3;
+}
+
+/* =========================================
+   4. TRIANGULAR OPENING FLAP
+========================================= */
+
+.envelope-flap {
+    position: absolute;
+
+    top: 40px;
+    left: 0;
+
+    width: 100%;
+    height: 80px;
+
+    background: #91c2ec;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        50% 100%
+    );
+
+    transform-origin: top center;
+    transform: rotateX(0deg);
+
+    transform-style: preserve-3d;
+    backface-visibility: visible;
+
+    transition:
+        transform 0.7s ease,
+        z-index 0s 0.35s;
+
+    z-index: 5;
+}
+
+/* =========================================
+   5. HEART SEAL
+========================================= */
+
+.envelope-heart {
+    position: absolute;
+
+    top: 95px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: #e58eaa;
+    font-size: 30px;
+
+    z-index: 6;
+
+    transition: opacity 0.3s ease;
+}
+
+/* =========================================
+   OPENING ANIMATION
+========================================= */
+
+/* Fold the flap backward */
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+/* Bring the letter out */
+
+.envelope.open .envelope-letter {
+    transform: translateY(-35px) rotate(5deg);
+    z-index: 2;
+}
+
+/* Hide the heart seal */
+
+.envelope.open .envelope-heart {
+    opacity: 0;
+}
+
+/* =================================
+   LETTER DATES
+================================= */
+
+.letter-date {
+    display: block;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: 12px;
+
+    color: #91a9c1;
+
+    margin-bottom: 8px;
+}
+
+
+/* PIN LOCK SCREEN */
+.pin-screen {
+    position: fixed;
+    inset: 0;
+    background-color: #dceeff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.pin-box {
+    background-color: #fffaf0;
+    padding: 35px 25px;
+    width: 85%;
+    max-width: 350px;
+    text-align: center;
+    border: 2px solid #b7d7f5;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.pin-box h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 32px;
+    color: #527da8;
+}
+
+.pin-box p {
+    color: #647b91;
+}
+
+#pinInput {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin: 20px 0;
+    border: 2px solid #b7d7f5;
+    border-radius: 10px;
+    font-size: 24px;
+    text-align: center;
+    letter-spacing: 10px;
+}
+
+#pinButton {
+    background-color: #8bbce8;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#pinButton:hover {
+    background-color: #679dcc;
+}
+
+#pinError {
+    color: #d66b6b;
+    font-size: 14px;
+}
